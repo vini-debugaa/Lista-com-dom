@@ -1,6 +1,6 @@
 A Lista com DOM é uma aplicação web simples e interativa para organizar tarefas do dia a dia. O projeto demonstra como uma página pode responder às ações da pessoa usuária e atualizar seu conteúdo dinamicamente com JavaScript e manipulação do DOM.
 
-Sobre o projeto
+*Sobre o projeto*
 
 A interface foi pensada para ser direta: basta escrever uma tarefa e adicioná-la à lista. Cada item pode ser marcado como concluído ou removido individualmente. Também é possível limpar, de uma só vez, as tarefas concluídas. A quantidade de tarefas pendentes é atualizada conforme a lista muda.
 
