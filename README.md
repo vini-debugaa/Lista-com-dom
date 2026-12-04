@@ -1,3 +1,5 @@
+**LISTA COM DOM**
+
 A Lista com DOM é uma aplicação web simples e interativa para organizar tarefas do dia a dia. O projeto demonstra como uma página pode responder às ações da pessoa usuária e atualizar seu conteúdo dinamicamente com JavaScript e manipulação do DOM.
 
 **Sobre o projeto**
