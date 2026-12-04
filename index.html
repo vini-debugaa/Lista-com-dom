@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lista de tarefas interativa criada com HTML, CSS e JavaScript/DOM.">
+  <title>Lista com DOM | Interfaces Web II</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app" aria-labelledby="titulo">
+    <header class="topo">
+      <span class="etiqueta">INTERFACES WEB II</span>
+      <h1 id="titulo">Lista com DOM</h1>
+      <p>Organize suas tarefas, uma de cada vez.</p>
+    </header>
+
+    <section class="painel" aria-label="Gerenciador de tarefas">
+      <form id="form-tarefa" class="form-tarefa">
+        <label class="sr-only" for="entrada-tarefa">Digite uma tarefa</label>
+        <input id="entrada-tarefa" name="tarefa" type="text" maxlength="120" placeholder="O que você precisa fazer?" autocomplete="off" required>
+        <button type="submit">Adicionar</button>
+      </form>
+
+      <div class="resumo">
+        <span id="contador">0 tarefas</span>
+        <button id="limpar-concluidas" class="botao-texto" type="button">Limpar concluídas</button>
+      </div>
+
+      <ul id="lista-tarefas" class="lista" aria-live="polite" aria-label="Tarefas"></ul>
+      <p id="estado-vazio" class="vazio">Sua lista está vazia. Adicione uma tarefa para começar.</p>
+    </section>
+    <footer>As tarefas ficam salvas neste navegador.</footer>
+  </main>
+</body>
+</html>
