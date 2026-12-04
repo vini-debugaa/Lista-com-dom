@@ -1,25 +1,32 @@
-# Lista com DOM — Interfaces Web II
+A Lista com DOM é uma aplicação web simples e interativa para organizar tarefas do dia a dia. O projeto demonstra como uma página pode responder às ações da pessoa usuária e atualizar seu conteúdo dinamicamente com JavaScript e manipulação do DOM.
 
-Aplicação estática de lista de tarefas feita com HTML, CSS e JavaScript, demonstrando criação e atualização de elementos do DOM. Os dados são armazenados no `localStorage` do navegador.
+Sobre o projeto
 
-## Funcionalidades
+A interface foi pensada para ser direta: basta escrever uma tarefa e adicioná-la à lista. Cada item pode ser marcado como concluído ou removido individualmente. Também é possível limpar, de uma só vez, as tarefas concluídas. A quantidade de tarefas pendentes é atualizada conforme a lista muda.
 
-- Adicionar tarefas;
-- Marcar tarefas como concluídas ou pendentes;
-- Remover uma tarefa;
-- Limpar todas as tarefas concluídas;
-- Manter os dados salvos neste navegador após recarregar a página.
+As tarefas ficam salvas no localStorage do navegador. Isso permite fechar ou recarregar a página sem perder os dados naquele mesmo navegador. Como o armazenamento é local, as tarefas não são compartilhadas entre dispositivos ou navegadores diferentes.
 
-## Executar localmente
+Tecnologias utilizadas
 
-Abra `index.html` em um navegador moderno. Não há etapa de compilação ou dependências de servidor.
+•
+HTML5 — estrutura e conteúdo da página;
 
-## Publicar com GitHub Pages
+•
+CSS3 — estilos e adaptação da interface a diferentes tamanhos de tela;
 
-1. Crie um repositório no GitHub chamado `lista-com-dom`.
-2. Envie para a raiz do repositório os arquivos `index.html`, `style.css` e `script.js` (este README também pode ser enviado).
-3. No repositório, acesse **Settings → Pages**.
-4. Em **Build and deployment**, escolha **Deploy from a branch**; selecione a branch `main` e a pasta `/(root)`; clique em **Save**.
-5. Aguarde o GitHub Pages concluir a publicação. O endereço terá o formato `https://SEU-USUARIO.github.io/lista-com-dom/`.
-6. Abra esse endereço, teste adicionar/concluir/remover uma tarefa e faça uma captura de tela. O primeiro deploy pode levar alguns minutos.
+•
+JavaScript — eventos, regras da lista e atualização dos elementos do DOM;
+
+•
+Local Storage — armazenamento das tarefas no navegador.
+
+Conceitos demonstrados
+
+O projeto utiliza seletores para acessar elementos HTML, eventos para responder às ações do usuário e métodos do DOM para criar, atualizar e remover itens. A função de renderização mantém a lista apresentada na tela sincronizada com os dados armazenados.
+
+Aplicação publicada
+
+Acesse a versão pública: 
+Lista com DOM no [GitHub Pages.](https://vini-debugaa.github.io/Lista-com-dom/)
+
 
