@@ -23,6 +23,3 @@ Abra `index.html` em um navegador moderno. Não há etapa de compilação ou dep
 5. Aguarde o GitHub Pages concluir a publicação. O endereço terá o formato `https://SEU-USUARIO.github.io/lista-com-dom/`.
 6. Abra esse endereço, teste adicionar/concluir/remover uma tarefa e faça uma captura de tela. O primeiro deploy pode levar alguns minutos.
 
-## Observação para a entrega
-
-Inclua no PDF o nome completo do(s) aluno(s), capturas reais da página publicada e o link público confirmado. Não use o endereço ilustrativo acima sem substituir `SEU-USUARIO` pelo nome de usuário real e verificar que a página abre.
